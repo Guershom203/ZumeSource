@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- ================= META ================= -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ================= SEO ================= -->
+    <title>ZumeSource | Professional Construction & Cleaning Services</title>
+    <meta name="description" content="ZumeSource provides professional construction and cleaning services with quality, reliability, and excellence across South Africa.">
+    <meta name="keywords" content="ZumeSource, construction company, building services, cleaning services, renovation, South Africa">
+    <meta name="author" content="ZumeSource">
+    <meta name="robots" content="index, follow">
+
+    <!-- ================= CANONICAL ================= -->
+    <link rel="canonical" href="https://www.pcmconstruction.co.za/">
+
+    <!-- ================= OPEN GRAPH ================= -->
+    <meta property="og:title" content="ZumeSource | Professional Construction & Cleaning Services">
+    <meta property="og:description" content="Reliable construction and cleaning services you can trust.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.pcmconstruction.co.za/">
+    <meta property="og:image" content="https://www.pcmconstruction.co.za/images/og-image.jpg">
+
+
+
+    <!-- ================= FAVICON ================= -->
+    <link rel="icon" href="images/favicon.png" type="image/png">
+
+    <!-- ================= CSS ================= -->
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/map.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="navbar">
+        <h1>ZumeSource</h1>
+
+        <nav>
+            <a href="index.html" class="active">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="explore-cleaning.html">Cleaning Services</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">
+            🌙
+        </button>
+    </header>
+
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+        <h2>Building Strong Foundations for the Future</h2>
+        <p>
+            ZumeSource Construction Business and Management delivers reliable,
+            high-quality construction services across South Africa.
+            We combine expertise, innovation, and integrity in every project.
+        </p>
+
+        <a class="btn"
+           href="https://wa.me/27692848308"
+           target="_blank"
+           rel="noopener">
+            Chat on WhatsApp
+        </a>
+    </section>
+
+    <!-- ================= CONTENT ================= -->
+    <section class="content">
+        <h3>Why Choose ZumeSource?</h3>
+
+        <p>
+            With years of experience in civil engineering, architecture,
+            metal construction, and infrastructure development,
+            ZumeSource is trusted by residential, commercial,
+            and industrial clients.
+        </p>
+
+        <p>
+            Our professional team ensures projects are completed on time,
+            within budget, and according to industry standards.
+        </p>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <p>
+            📞 069 284 83 08 / 068 527 36 85 <br>
+            ✉ <a href="mailto:Zumesource@gmail.com">
+              Zumesource@gmail.com
+            </a>
+        </p>
+        <p>© 2025 ZumeSource. All Rights Reserved.</p>
+    </footer>
+
+    <!-- ================= JAVASCRIPT ================= -->
+    <script src="js/main.js" defer></script>
+    <script src="js/gallery.js" defer></script>
+    <script src="js/map.js" defer></script>
+    <script src="js/whatsapp.js" defer></script>
+    <script src="js/theme-toggle.js" defer></script>
+
+    <script>
+      const currentPage = location.pathname.split("/").pop();
+      const links = document.querySelectorAll('.navbar a');
+
+      links.forEach(link => {
+        if (link.getAttribute('href') === currentPage) {
+          link.classList.add('active');
+        }
+      });
+    </script>
+
+</body>
+</html>

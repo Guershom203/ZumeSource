@@ -1,0 +1,111 @@
+/* =====================================================
+   SERVICES PAGE – PCM CONSTRUCTION (PROFESSIONAL BLUE)
+   ===================================================== */
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  padding: 60px 40px;
+  background: #e6f7ff; /* light aqua background */
+  transition: background 0.3s ease;
+}
+
+/* SERVICE CARD */
+.service-card {
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 16px rgba(0, 0, 128, 0.15); /* blue shadow */
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  border: 2px solid transparent;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 24px rgba(0, 0, 128, 0.25);
+  border-color: #00bfff; /* aqua border on hover */
+}
+
+/* IMAGE */
+.service-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.service-card img:hover {
+  transform: scale(1.03);
+}
+
+/* TEXT */
+.service-card h3 {
+  color: #007acc; /* professional blue */
+  font-size: 20px;
+  margin: 20px 20px 10px;
+  transition: color 0.3s ease;
+}
+
+.service-card p {
+  margin: 0 20px 25px;
+  line-height: 1.7;
+  font-size: 15px;
+  color: #004080; /* dark blue text */
+  transition: color 0.3s ease;
+}
+
+/* =====================================================
+   RESPONSIVE FIXES
+   ===================================================== */
+
+/* Small phones */
+@media (max-width: 360px) {
+  .services-grid {
+    padding: 25px 15px;
+    gap: 20px;
+  }
+
+  .service-card img {
+    height: 160px;
+  }
+}
+
+/* Phones */
+@media (max-width: 480px) {
+  .services-grid {
+    padding: 30px 20px;
+  }
+
+  .service-card h3 {
+    font-size: 18px;
+  }
+
+  .service-card p {
+    font-size: 14px;
+  }
+}
+
+/* Tablets */
+@media (min-width: 481px) and (max-width: 768px) {
+  .services-grid {
+    padding: 40px 30px;
+  }
+}
+
+/* Small laptops */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .services-grid {
+    padding: 50px 40px;
+  }
+}
+
+/* Large screens */
+@media (min-width: 1025px) {
+  .services-grid {
+    padding: 80px 60px;
+  }
+}

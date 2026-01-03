@@ -1,0 +1,136 @@
+/* =====================================================
+   INTERACTIVE MAP STYLES – PCM CONSTRUCTION (PURPLE THEME + INTERACTIVE ANIMATION)
+   ===================================================== */
+
+/* ================= MAP CONTAINER ================= */
+.maps {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 32px;
+    margin-top: 60px;
+    padding: 28px;
+    position: relative;
+    border-radius: 24px;
+    background: linear-gradient(
+        135deg,
+        rgba(92, 45, 145, 0.08),
+        rgba(140, 90, 190, 0.12)
+    );
+    backdrop-filter: blur(6px);
+    perspective: 1200px; /* For 3D tilt effect */
+}
+
+/* ================= MAP FRAME ================= */
+.maps iframe {
+    position: relative;
+    width: 100%;
+    max-width: 600px;
+    height: 420px;
+    border-radius: 18px;
+    border: 2px solid rgba(130, 80, 190, 0.25);
+    cursor: pointer;
+    box-shadow:
+        0 18px 45px rgba(72, 25, 130, 0.25),
+        inset 0 0 0 1px rgba(255, 255, 255, 0.04);
+    filter: grayscale(15%) contrast(1.05) brightness(0.96);
+    transform-style: preserve-3d;
+    transition:
+        transform 0.5s ease,
+        box-shadow 0.5s ease,
+        filter 0.35s ease,
+        border-color 0.35s ease;
+}
+
+/* ================= HOVER & INTERACTIVE EFFECT ================= */
+.maps iframe:hover {
+    transform: translateY(-6px) scale(1.03) rotateX(3deg) rotateY(3deg);
+    filter: grayscale(0%) brightness(1);
+    border-color: rgba(170, 120, 255, 0.7);
+    box-shadow:
+        0 30px 70px rgba(90, 40, 160, 0.45),
+        0 0 30px rgba(170, 120, 255, 0.35);
+    z-index: 5;
+}
+
+/* ================= ACTIVE STATE ================= */
+.maps iframe:active {
+    transform: translateY(-3px) scale(1.01) rotateX(0deg) rotateY(0deg);
+}
+
+/* ================= ACCESSIBILITY FOCUS ================= */
+.maps iframe:focus-visible {
+    outline: none;
+    box-shadow:
+        0 0 0 3px rgba(170, 120, 255, 0.9),
+        0 20px 50px rgba(90, 40, 160, 0.4);
+}
+
+/* ================= FLOATING + PARALLAX ANIMATION ================= */
+.maps iframe:nth-child(1) {
+    animation: floatLeft 7s ease-in-out infinite;
+}
+.maps iframe:nth-child(2) {
+    animation: floatRight 7s ease-in-out infinite;
+}
+
+@keyframes floatLeft {
+    0% { transform: translateY(0) rotateX(0deg) rotateY(0deg); }
+    25% { transform: translateY(-6px) rotateX(1deg) rotateY(-1deg); }
+    50% { transform: translateY(-12px) rotateX(2deg) rotateY(-2deg); }
+    75% { transform: translateY(-6px) rotateX(1deg) rotateY(-1deg); }
+    100% { transform: translateY(0) rotateX(0deg) rotateY(0deg); }
+}
+
+@keyframes floatRight {
+    0% { transform: translateY(0) rotateX(0deg) rotateY(0deg); }
+    25% { transform: translateY(6px) rotateX(-1deg) rotateY(1deg); }
+    50% { transform: translateY(12px) rotateX(-2deg) rotateY(2deg); }
+    75% { transform: translateY(6px) rotateX(-1deg) rotateY(1deg); }
+    100% { transform: translateY(0) rotateX(0deg) rotateY(0deg); }
+}
+
+/* ================= RESPONSIVE DESIGN ================= */
+
+/* Large screens */
+@media (min-width: 1400px) {
+    .maps iframe {
+        max-width: 660px;
+        height: 460px;
+    }
+}
+
+/* Desktop */
+@media (max-width: 1200px) {
+    .maps { gap: 26px; }
+    .maps iframe { height: 400px; }
+}
+
+/* Tablets */
+@media (max-width: 1024px) {
+    .maps { flex-direction: column; align-items: center; }
+    .maps iframe { max-width: 92%; height: 380px; }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .maps { padding: 18px; }
+    .maps iframe {
+        height: 320px;
+        border-radius: 16px;
+        box-shadow: 0 12px 28px rgba(80, 40, 140, 0.3);
+        animation: none;
+    }
+    .maps iframe:hover { transform: none; box-shadow: 0 12px 28px rgba(80, 40, 140, 0.3); }
+}
+
+/* Small phones */
+@media (max-width: 480px) { .maps iframe { height: 260px; } }
+
+/* Extra small */
+@media (max-width: 360px) { .maps iframe { height: 220px; } }
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    .maps iframe { animation: none; transition: none; }
+}

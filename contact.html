@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- ================= META ================= -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ================= SEO ================= -->
+    <title>Contact Us | ZumeSource</title>
+    <meta name="description" content="Get in touch with ZumeSource for professional construction and cleaning services. We offer reliable, high-quality services across South Africa.">
+    <meta name="keywords" content="ZumeSource, contact, construction company, cleaning services, South Africa, Johannesburg, Pretoria">
+    <meta name="author" content="ZumeSource">
+    <meta name="robots" content="index, follow">
+
+    <!-- ================= CANONICAL ================= -->
+    <link rel="canonical" href="https://www.pcmconstruction.co.za/contact.html">
+
+    <!-- ================= OPEN GRAPH ================= -->
+    <meta property="og:title" content="Contact Us | ZumeSource">
+    <meta property="og:description" content="Reach out to ZumeSource for construction and cleaning services across South Africa.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.pcmconstruction.co.za/contact.html">
+    <meta property="og:image" content="https://www.pcmconstruction.co.za/images/og-image.jpg">
+
+    <!-- ================= FAVICON ================= -->
+    <link rel="icon" href="images/favicon.png" type="image/png">
+
+    <!-- ================= CSS ================= -->
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/contact.css">
+    <link rel="stylesheet" href="css/map.css">
+    <link rel="stylesheet" href="css/global.css">
+
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="navbar">
+        <h1>ZumeSource</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html" class="active">Contact</a>
+            <a href="explore-cleaning.html">Cleaning Services</a>
+        </nav>
+
+        <!-- Dark mode toggle -->
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+    </header>
+
+    <!-- ================= CONTACT INFO ================= -->
+    <section class="contact-info">
+        <h2>Get in Touch</h2>
+
+        <p><strong>Johannesburg:</strong> Linmeyer, Risi Avenue 209</p>
+        <p><strong>Pretoria:</strong> 135 Celliers Street, Sunnyside</p>
+
+        <p>📞 <a href="https://wa.me/27692848308" target="_blank" rel="noopener">Chat on WhatsApp</a></p>
+        <p>✉ <a href="mailto:Zumesource@gmail.com">Zumesource@gmail.com</a></p>
+        <p>🕒 Mon–Fri: 8am–5pm | Sat: 9am–1pm</p>
+
+        <div class="maps">
+            <!-- Johannesburg Map -->
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3578.0867099671123!2d28.07225727521269!3d-26.258849077042914!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1e950f9844b2c5b1%3A0x1286c25a1da86ac8!2s209%20Risi%20Ave%2C%20Linmeyer%2C%20Johannesburg%20South%2C%202105!5e0!3m2!1sfr!2sza!4v1766679738801!5m2!1sfr!2sza" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+            <!-- Pretoria Map -->
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3593.4401741739257!2d28.201876775195007!3d-25.7560206773554!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1e9562208b3962a7%3A0x1a30cb3341cbdf14!2s135%20Celliers%20St%2C%20Sunnyside%2C%20Pretoria%2C%200002!5e0!3m2!1sfr!2sza!4v1766679817143!5m2!1sfr!2sza" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </section>
+
+    <!-- ================= CONTACT FORM ================= -->
+    <section class="contact-form">
+        <h2>Send Us a Message</h2>
+
+        <form id="contactForm"
+      action="https://formsubmit.co/Zumesource@gmail.com"
+      method="POST">
+
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_subject" value="New Message - ZumeSource">
+
+    <label>Name</label>
+    <input type="text" name="name" required>
+
+    <label>Email</label>
+    <input type="email" name="email" required>
+
+    <label>Message</label>
+    <textarea name="message" required></textarea>
+
+    <button type="submit">Send Message</button>
+
+    <!-- Notification -->
+    <div id="notification" class="notification">
+        ✅ Your message has been sent successfully!
+    </div>
+</form>
+
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <p>© 2025 ZumeSource. All Rights Reserved.</p>
+    </footer>
+
+    <!-- ================= WHATSAPP FLOAT BUTTON ================= -->
+    <a href="https://wa.me/27692848308" class="whatsapp-float" target="_blank" rel="noopener">💬</a>
+
+    <!-- ================= JAVASCRIPT ================= -->
+    <script src="js/main.js" defer></script>
+    <script src="js/map.js" defer></script>
+    <script src="js/whatsapp.js" defer></script>
+    <script src="js/theme-toggle.js" defer></script>
+    <script src="js/contact-form.js" defer></script>
+    <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&callback=initMap" async defer></script>
+
+</body>
+
+</html>
